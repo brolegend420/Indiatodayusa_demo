@@ -1,0 +1,7 @@
+{
+  "name": "Catherine - India Today Bakery Assistant",
+  "description": "A friendly voice-powered AI assistant for India Today Bakery in Southlake, TX. Catherine helps customers place orders for custom cakes, traditional Indian desserts, and savory snacks using the Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
